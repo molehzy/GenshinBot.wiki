@@ -1,1 +1,1 @@
-Welcome to the GenshinBot wiki!
+[简单说明](https://github.com/molehzy/GenshinBot/wiki/%E7%AE%80%E5%8D%95%E8%AF%B4%E6%98%8E)
